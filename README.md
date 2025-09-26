@@ -1,8 +1,8 @@
-🚗 Car Rental – Next.js Araç Kiralama Uygulaması
+# 🚗 Car Rental – Next.js Araç Kiralama Uygulaması
 
 Bu proje, Next.js ve MongoDB kullanılarak geliştirilmiş bir araç kiralama uygulamasıdır. Stripe ödeme entegrasyonu sayesinde kullanıcılar gerçek bir kiralama/ödeme akışını deneyimleyebilir.
 
-🔥 # Özellikler
+# 🔥 Özellikler
 
 Araç Listeleme: Tüm araçlar ana sayfada listelenir.
 
@@ -20,7 +20,7 @@ Sipariş durumu ekranında bilgilendirme
 
 Sipariş Yönetimi: Kullanıcının geçmiş siparişlerini görüntüleyebilme.
 
-🛠 # Kullanılan Teknolojiler
+# 🛠 Kullanılan Teknolojiler
 
 Frontend: Next.js (App Router), React, Tailwind CSS, TypeScript
 
@@ -32,7 +32,9 @@ State Management: React Hooks (useState, useEffect)
 
 Deployment: Vercel
 
-📸 # Ekran Görüntüleri
+# 📸 Ekran Görüntüleri
+![car-rental](https://github.com/user-attachments/assets/2607d140-c400-4a11-8333-16819b32c21b)
+
 
 Ana sayfa (araç listesi + arama)
 
