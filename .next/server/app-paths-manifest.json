@@ -1,0 +1,12 @@
+{
+  "/(pages)/page": "app/(pages)/page.js",
+  "/api/(endpoints)/cars/route": "app/api/(endpoints)/cars/route.js",
+  "/favicon.ico/route": "app/favicon.ico/route.js",
+  "/(pages)/car/[id]/page": "app/(pages)/car/[id]/page.js",
+  "/api/(endpoints)/cars/[id]/route": "app/api/(endpoints)/cars/[id]/route.js",
+  "/api/(endpoints)/checkout/route": "app/api/(endpoints)/checkout/route.js",
+  "/(pages)/success/page": "app/(pages)/success/page.js",
+  "/(pages)/orders/page": "app/(pages)/orders/page.js",
+  "/api/(endpoints)/orders/route": "app/api/(endpoints)/orders/route.js",
+  "/api/(endpoints)/orders/[id]/route": "app/api/(endpoints)/orders/[id]/route.js"
+}

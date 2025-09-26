@@ -1,0 +1,9 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 7, "column": 0}, "map": {"version":3,"sources":["file:///Users/nevaldurmaz/Desktop/car_rental/src/app/%28pages%29/error.tsx"],"sourcesContent":["\"use client\";\n\ninterface Props {\n  error: Error;\n  reset: () => void;\n}\n\nconst Error = ({ error, reset }: Props) => {\n  return (\n    <div className=\"bg-red-400 mx-auto p-5 rounded-md text-white mt-[200px] max-w-[500px] w-[90%]\">\n      <h1 className=\"font-semibold text-lg\">Üzgünüz bir sorun oluştu!</h1>\n      <p className=\"my-3\">{error.name}</p>\n\n      <div className=\"flex justify-center\">\n        <button onClick={reset} className=\"border py-1 px-3 rounded-md cursor-pointer \">\n          Tekrar Dene\n        </button>\n      </div>\n    </div>\n  );\n};\n\nexport default Error;\n"],"names":[],"mappings":";;;;AAAA;;AAOA,MAAM,QAAQ,CAAC,EAAE,KAAK,EAAE,KAAK,EAAS;IACpC,qBACE,8OAAC;QAAI,WAAU;;0BACb,8OAAC;gBAAG,WAAU;0BAAwB;;;;;;0BACtC,8OAAC;gBAAE,WAAU;0BAAQ,MAAM,IAAI;;;;;;0BAE/B,8OAAC;gBAAI,WAAU;0BACb,cAAA,8OAAC;oBAAO,SAAS;oBAAO,WAAU;8BAA8C;;;;;;;;;;;;;;;;;AAMxF;uCAEe","debugId":null}},
+    {"offset": {"line": 57, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 62, "column": 0}, "map": {"version":3,"sources":["file:///Users/nevaldurmaz/Desktop/car_rental/node_modules/next/src/server/route-modules/app-page/vendored/ssr/react-jsx-dev-runtime.ts"],"sourcesContent":["module.exports = require('../../module.compiled').vendored[\n  'react-ssr'\n].ReactJsxDevRuntime\n"],"names":["module","exports","require","vendored","ReactJsxDevRuntime"],"mappings":";AAAAA,OAAOC,OAAO,GAAGC,QAAQ,4HAAyBC,QAAQ,CACxD,YACD,CAACC,kBAAkB","ignoreList":[0],"debugId":null}},
+    {"offset": {"line": 64, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}
